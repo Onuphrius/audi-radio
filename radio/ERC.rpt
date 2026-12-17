@@ -1,0 +1,23 @@
+ERC report (2026-12-12T12:34:27, Encoding UTF8)
+Report includes: Warnings
+
+***** Sheet /
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(6450 mils, 1300 mils): Label '12V_RAW'
+[multiple_net_names]: Both +3V3 and DVDD are attached to the same items; +3V3 will be used in the netlist
+    ; warning
+    @(9450 mils, 6350 mils): Symbol #PWR03 Pin 1 [Power input, Line]
+    @(8800 mils, 1250 mils): Label 'DVDD'
+[multiple_net_names]: Both GND and AGND are attached to the same items; GND will be used in the netlist
+    ; warning
+    @(9400 mils, 5850 mils): Symbol #PWR04 Pin 1 [Power input, Line]
+    @(8900 mils, 2550 mils): Label 'AGND'
+
+ ** ERC messages: 3  Errors 0  Warnings 3
+
+ ** Ignored checks:
+    - Global label only appears once in the schematic
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters
